@@ -1,0 +1,9 @@
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\bin\Debug\UniQebul.exe.config
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\bin\Debug\UniQebul.exe
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\bin\Debug\UniQebul.pdb
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\obj\Debug\UniQebul.csproj.AssemblyReference.cache
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\obj\Debug\UniQebul.Form1.resources
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\obj\Debug\UniQebul.csproj.GenerateResource.cache
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\obj\Debug\UniQebul.csproj.CoreCompileInputs.cache
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\obj\Debug\UniQebul.exe
+C:\Users\turan\Desktop\UniversitetQebul_VS2017 (2)\UniQebul\obj\Debug\UniQebul.pdb
